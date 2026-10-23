@@ -802,4 +802,5 @@ All implementation, integration, testing, and debugging decisions were made, rev
 - **Stronger retrieval evaluation** — expand the golden set and add end-to-end response quality metrics
 - **Streaming responses** — stream LLM tokens to the frontend for faster perceived response times
 
+
 ---
